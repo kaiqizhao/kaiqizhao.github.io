@@ -1,4 +1,45 @@
 [
+    
+    {
+        "type" : "publication",
+        "title": "AnchorGK: Anchor-based Incremental and Stratified Graph Learning Framework for Inductive Spatio-Temporal Kriging",
+        "authors": "Xiaobin Ren, Kaiqi Zhao, Katerina Taskova, Patricia J. Riddle",
+        "venue": "KDD",
+        "year": "2026",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "Unseen Anomaly Detection from System Logs",
+        "authors": "Yanni Tang, Zhuoxing Zhang, Lanting Fang, Sebastian Link, Wu Chen, Kaiqi Zhao",
+        "venue": "SIGMOD",
+        "year": "2026",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "ZipLJP : Zipped Information Processor for Legal Judgment Prediction",
+        "authors": "Fanghao Lou, Qiqi Wang, Guanyu Chen, Kaiqi Zhao, Huijia Li",
+        "venue": "AAAI",
+        "year": "2026",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "RECAST: Route-Enhanced Conditional Anomalous Sub-trajectory Detection",
+        "authors": "Ziyi Jiang, Qiqi Wang, Xuyang Sun, Gillian Dobbie, Xiaoling Lu, Yalei Du, Yuanyuan Zhang, Kaiqi Zhao",
+        "venue": "SIGSPATIAL",
+        "year": "2025",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "HUSK: A Hierarchically Structured Urban Knowledge Graph Dataset for Multi-Level Spatial Tasks",
+        "authors": "Qiqi Wang, Guanjin Wang, Yihong Pan, Zhipeng Lin, Huijia Li, Qian Liu, Kaiqi Zhao",
+        "venue": "CIKM",
+        "year": "2025",
+        "role": "corresponding"
+    },
     {
         "type" : "publication",
         "title": "Substructure-aware Log Anomaly Detection",
