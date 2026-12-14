@@ -1,6 +1,22 @@
 [
     {
         "type": "course",
+        "name": "Computing Thinking and Practice in Programming",
+        "code": "COMP1012",
+        "corhort": "Undergraduate Course",
+        "year": "Fall",
+        "university": "HITSZ"
+    },
+    {
+        "type": "course",
+        "name": "Artificial Intelligence",
+        "code": "COMP3005E",
+        "corhort": "Undergraduate Course",
+        "year": "Spring",
+        "university": "HITSZ"
+    },
+    {
+        "type": "course",
         "name": "Algorithms for Massive Data",
         "code": "COMPSCI753",
         "corhort": "Postgraduate Course",
