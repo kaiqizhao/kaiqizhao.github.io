@@ -1,13 +1,49 @@
 [
     {
         "type": "student-group",
-        "title": "Current PhDs at UoA",
+        "title": "Current postgraduate students at HITSZ",
         "students": [
             {
-                "name": "Ziyi Jiang",
-                "year": "2022 – present",
-                "research": "Anomalous trajectory detection, trajectory generation"
+                "name": "Guangbo Deng (PhD)",
+                "year": "2025 – present",
+                "research": "Satellite-to-Radar reconstruction"
             },
+            {
+                "name": "You Wu (PhD)",
+                "year": "2026 – present",
+                "research": "Multi-source heterogeneous data-enhanced time series forecasting"
+            },
+            {
+                "name": "Jinrun Dai (PhD)",
+                "year": "2026 – present",
+                "research": "Knowledge-enhanced meteorological AI models"
+            }
+            {
+                "name": "Zhiyi Li",
+                "year": "2025 – present",
+                "research": "Conditioned semantic trajectory generation"
+            },
+            {
+                "name": "Yu Deng",
+                "year": "2026 – present",
+                "research": "Knowledge-enhanced meteorological AI models"
+            },
+            {
+                "name": "Huang Du",
+                "year": "2026 – present",
+                "research": "Cross-city transfer learning for trajectory generation"
+            },
+            {
+                "name": "Jiawei Li",
+                "year": "2026 – present",
+                "research": "Cross-modal time series forecasting"
+            }
+        ]
+    },
+    {
+        "type": "student-group",
+        "title": "PhDs at UoA",
+        "students": [
             {
                 "name": "Xuyang Sun",
                 "year": "2024 – present",
@@ -17,11 +53,6 @@
                 "name": "Xianda Zheng",
                 "year": "2022 – present",
                 "research": "Graph learning, temporal knowledge graph reasoning"
-            },
-            {
-                "name": "Yanni Tang",
-                "year": "2023 – present",
-                "research": "Sub-graph representation learning for intelligent softwares"
             },
             {
                 "name": "Zijian Huang",
@@ -45,8 +76,20 @@
         "title": "Alumni",
         "students": [
             {
+                "name": "Yanni Tang",
+                "degree": "PhD",
+                "year": "Graduated in 2026"
+            },
+            {
+                "name": "Ziyi Jiang",
+                "degree": "PhD",
+                "year": "Graduated in 2026"
+            },
+            {
                 "name": "Xiaobin Ren",
-                "year": "Thesis submitted"
+                "degree": "PhD",
+                "year": "Graduated in 2025",
+                "employment": "Postdoc at Peking University"
             },
             {
                 "name": "Philipp Skavantzos",
