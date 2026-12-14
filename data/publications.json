@@ -1,5 +1,26 @@
 [
-    
+    {
+        "type" : "publication",
+        "title": "Radar-PGT: Progressive Gaussian Tree for Large-Scale Satellite-to-Radar Reconstruction",
+        "authors": "Guangbo Deng, Ziang Hu, Yaqi Liu, Junteng Zhao, Xinyu Zhang, Kenghong Lin, Kaiqi Zhao, Yunming Ye",
+        "venue": "AAAI",
+        "year": "2027",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "Learning Flow-Aware Satellite Context for Site-Specific Wind Speed Forecasting",
+        "authors": "Junteng Zhao, Baoquan Zhang, Kenghong Lin, Yikai Li, Kaiqi Zhao, Xutao Li, Yunming Ye",
+        "venue": "AAAI",
+        "year": "2027",
+    },
+    {
+        "type" : "publication",
+        "title": "Decoupling Search-Space Bias in Multimodal Abduction-to-Transfer",
+        "authors": "Ruofan Wang, Zijian Huang, Xianda Zheng, Jian Cheng, Yuchen Su, Qiqi Wang, Robert Amor, Kaiqi Zhao, Meng-Fen Chiang",
+        "venue": "KDD",
+        "year": "2027",
+    },
     {
         "type" : "publication",
         "title": "AnchorGK: Anchor-based Incremental and Stratified Graph Learning Framework for Inductive Spatio-Temporal Kriging",
@@ -16,6 +37,30 @@
         "year": "2026",
         "role": "corresponding"
     },
+    {
+        "type" : "publication",
+        "title": "LegalChainReasoner: Grounding Criminal Judicial Opinion Generation via Structured Legal Chains.",
+        "authors": "Weizhe Shi, Qiqi Wang, Yihong Pan, Qian Liu, Kaiqi Zhao",
+        "venue": "ACL",
+        "year": "2026",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "Disentangling Reasoning Logic to Resolve Explicit Knowledge Conflicts.",
+        "authors": "Xianda Zheng, Zijian Huang, Meng-Fen Chiang, Jiamou Liu, Yuan Fang, Michael J. Witbrock, Kaiqi Zhao",
+        "venue": "ACL",
+        "year": "2026",
+        "role": "corresponding"
+    },
+    {
+        "type" : "publication",
+        "title": "Less is More: Knowledge-Aware Compression for Long Legal Judgment Prediction.",
+        "authors": "Fanghao Lou, Qiqi Wang, Guanyu Chen, Senbo Zhang, Kaiqi Zhao, Qian Liu, Huijia Li",
+        "venue": "ACL(Findings)",
+        "year": "2026",
+        "role": "corresponding"
+    }, 
     {
         "type" : "publication",
         "title": "ZipLJP : Zipped Information Processor for Legal Judgment Prediction",
